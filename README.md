@@ -35,23 +35,17 @@
 Here are my key personal projects and open-source solutions. These cards update automatically directly from GitHub.
 
 <div align="center">
-  <a href="https://github.com/pen-alchemist/WESM">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=WESM&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 1: WESM" />
+  <a href="https://github.com/pen-alchemist/timetravel">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=timetravel&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 1: timetravel" />
+  </a>
+  <a href="https://github.com/pen-alchemist/QA-Mobilester">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=QA-Mobilester&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 2: QA-Mobilester" />
+  </a>
+  <a href="https://github.com/pen-alchemist/PHASE-homunculusAI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=PHASE-homunculusAI&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 3: PHASE-homunculusAI" />
   </a>
   <a href="https://github.com/pen-alchemist/Machine-Learning-Course">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=Machine-Learning-Course&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 2: Machine-Learning-Course" />
-  </a>
-  <a href="https://github.com/pen-alchemist/Eye-Diskage">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=Eye-Diskage&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 3: Eye-Diskage" />
-  </a>
-  <a href="https://github.com/pen-alchemist/timetravel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=timetravel&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 4: timetravel" />
-  </a>
-  <a href="https://github.com/pen-alchemist/QCRC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=QCRC&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 5: QCRC" />
-  </a>
-  <a href="https://github.com/pen-alchemist/AnonymousIntelligence">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=AnonymousIntelligence&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 6: AnonymousIntelligence" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=Machine-Learning-Course&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 4: Machine-Learning-Course" />
   </a>
 
 </div>
