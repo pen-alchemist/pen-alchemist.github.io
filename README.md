@@ -13,10 +13,6 @@
     </a>
   </div>
 
-  <a href="https://colyte.pro">
-    <img src="https://img.shields.io/badge/🌐_Visit_my_project_website-0D1117?style=for-the-badge&logo=vercel&logoColor=00F2FE&borderColor=00F2FE" alt="Colyte Project Site" />
-  </a>
-
   <br><br>
 </div>
 
