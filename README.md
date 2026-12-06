@@ -36,16 +36,16 @@ Here are my key personal projects and open-source solutions. These cards update 
 
 <div align="center">
   <a href="https://github.com/pen-alchemist/timetravel">
-    <img src="[https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=timetravel&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE]" alt="Project 1: timetravel" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pen-alchemist&repo=timetravel&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 1: timetravel" />
   </a>
   <a href="https://github.com/pen-alchemist/QA-Mobilester">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=QA-Mobilester&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 2: QA-Mobilester" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pen-alchemist&repo=QA-Mobilester&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 2: QA-Mobilester" />
   </a>
   <a href="https://github.com/pen-alchemist/PHASE-homunculusAI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=PHASE-homunculusAI&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 3: PHASE-homunculusAI" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pen-alchemist&repo=PHASE-homunculusAI&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 3: PHASE-homunculusAI" />
   </a>
   <a href="https://github.com/pen-alchemist/Machine-Learning-Course">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pen-alchemist&repo=Machine-Learning-Course&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 4: Machine-Learning-Course" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=pen-alchemist&repo=Machine-Learning-Course&bg_color=0D1117&text_color=c9d1d9&title_color=00F2FE&border_color=00F2FE&icon_color=00F2FE" alt="Project 4: Machine-Learning-Course" />
   </a>
 
 </div>
